@@ -1,5 +1,6 @@
 # Acta 2. 09-11-2020
-## Todos los participantes han acudido a la reunión.
+##Participantes
+Todos los participantes han acudido a la reunión.
 
 * Alejandro Riquelme Castaño
 * Javier Santana Delgado
