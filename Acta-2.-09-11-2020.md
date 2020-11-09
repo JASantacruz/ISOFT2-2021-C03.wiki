@@ -1,5 +1,5 @@
 # Acta 2. 09-11-2020
-##Participantes
+## Participantes
 Todos los participantes han acudido a la reunión.
 
 * Alejandro Riquelme Castaño
