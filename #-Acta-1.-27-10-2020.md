@@ -1,4 +1,4 @@
-# Acta 1. 27-10-2020
+
 ## Participantes
 Todos los participantes han acudido a la reunión.
 * Alejandro Riquelme Castaño
