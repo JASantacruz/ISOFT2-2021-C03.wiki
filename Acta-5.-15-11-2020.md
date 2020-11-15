@@ -15,5 +15,4 @@
 1. * José Antonio Santacruz y Tamara Redondo: Recurso 1
 1. * Julio Sánchez-Heras y Alejandro Riquelme: Recurso 2
 1. * Javier Santana y José Antonio Oliver: Recurso 3
-* Duración de la reunión: 2h 15 min
-
+* Duración de la reunión: 3h
