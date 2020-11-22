@@ -1,1 +1,2 @@
 [Planificación](https://docs.google.com/spreadsheets/d/1DyHf1Om3OfjjcWit0Ftyx2GN6O56btiHXcXvnrn2tJs/edit?usp=sharing)
+[Revisión Iteración 1](https://docs.google.com/document/d/1q4_7PmdJ1vFUhbBl1571G5BnSNlNxlnckVes0Z9hnsI/edit?usp=sharing)
