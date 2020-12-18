@@ -3,3 +3,4 @@
 * [Manifiesto de cambios Iteración 1](https://docs.google.com/document/d/1d9E0Zp1Ohbqda7A6FSPHkgEFAPGqUisihI4NFb0sZq8/edit)
 * [Conclusiones Iteración 1](https://docs.google.com/document/d/1D_yYaT01oYadF-NMc_zmxYarNfNEI0F6y7rd8nZ4zN8/edit?usp=sharing)
 * [Conclusiones Iteración 2](https://docs.google.com/document/d/1dUnwGDxTGPo3G_3jnA7H59dhvBAI4JMrO-8FCLeVW4E/edit?usp=sharing)
+* [Conclusiones Iteración 3](https://docs.google.com/document/d/1dD3kvJUSQXZNC6UxYDkxzF3P8pYd0fLpSVp7FuTDFRU/edit?usp=sharing)
