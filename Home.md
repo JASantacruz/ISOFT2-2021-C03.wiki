@@ -22,7 +22,7 @@ Por último, tenemos también los documentos de Gestión de Calidad y Gestión d
 10. [Acta 10 - 18/12/2020](https://github.com/JASantacruz/ISOFT2-2021-C03/wiki/Acta-10.-18-12-2020)
 11. [Acta 11 - 20/12/2020](https://github.com/JASantacruz/ISOFT2-2021-C03/wiki/Acta-11.-20-12-2020)
 ***
-### ¿Cuál ha sido nuestra motivación?
+## ¿Cuál ha sido nuestra motivación?
 Esta pregunta puede ser un poco "trampa", ya que todo estudiante se centra en aprender todo lo que pueda para que luego se refleje
 en las distintas notas su aprobado, en nuestro caso, lo que más nos fomentó a comenzar con un impulso más notorio fue nuestro profesor
 (ya sabemos todos que esto se podría considerar "peloteo" pero las cosas hay que decirlas como son), además del tiempo que siempre esta
@@ -30,3 +30,9 @@ en contra sumado a los distintos trabajos de otras asignaturas, nos hizo que no 
 importante fue que al tener amigos estudiando en 4º, nos comentaron que las nuevas herramientas para nosotros que son GitHub y Maven se usaban
 bastante y nos serían de gran utilidad en un futuro. Por último y no menos importante nuestra propia motivación que llevamos arrastrando desde 
 el primer año que entramos en la universidad con la ilusión de terminar la carrera y trabajar de aquello que nos llama la atención y nos gusta.
+***
+## ¿De qué trata nuestro proyecto?
+A petición de una organización se creo nuestro proyecto "Fritura", hubo varios debates de como llamar a este proyecto pero finalmente se quedó
+con este nombre. Lo que contiene este software desarrollado son las funcionalidades necesarias para llevar un negocio de la manera más automática
+posible enfocado a la hostelería. Estas funcionalidades serán recogidas de los requisitos que nos especificó la organización, como por ejemplo
+realizar una comanda, reservar una mesa...
