@@ -21,6 +21,7 @@ Por último, tenemos también los documentos de Gestión de Calidad y Gestión d
 9. [Acta 9 - 16/12/2020](https://github.com/JASantacruz/ISOFT2-2021-C03/wiki/Acta-9.-16-12-2020)
 10. [Acta 10 - 18/12/2020](https://github.com/JASantacruz/ISOFT2-2021-C03/wiki/Acta-10.-18-12-2020)
 11. [Acta 11 - 20/12/2020](https://github.com/JASantacruz/ISOFT2-2021-C03/wiki/Acta-11.-20-12-2020)
+12. [Acta 12 - 21/12/2020](https://github.com/JASantacruz/ISOFT2-2021-C03/wiki/Acta-12.-21-12-2020)
 
 En este enlace se muestran las opiniones del equipo.
 
