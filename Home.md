@@ -21,6 +21,8 @@ Por último, tenemos también los documentos de Gestión de Calidad y Gestión d
 9. [Acta 9 - 16/12/2020](https://github.com/JASantacruz/ISOFT2-2021-C03/wiki/Acta-9.-16-12-2020)
 10. [Acta 10 - 18/12/2020](https://github.com/JASantacruz/ISOFT2-2021-C03/wiki/Acta-10.-18-12-2020)
 11. [Acta 11 - 20/12/2020](https://github.com/JASantacruz/ISOFT2-2021-C03/wiki/Acta-11.-20-12-2020)
+
+[Autoevaluación y Experiencias en el proyecto](https://github.com/JASantacruz/ISOFT2-2021-C03/wiki/Autoevaluaci%C3%B3n-y-Experiencias-en-el-proyecto)
 ***
 ## ¿Cuál ha sido nuestra motivación?
 Esta pregunta puede ser un poco "trampa", ya que todo estudiante se centra en aprender todo lo que pueda para que luego se refleje
