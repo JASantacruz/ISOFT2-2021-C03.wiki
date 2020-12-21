@@ -5,7 +5,7 @@ Aquí tendrás acceso a todas las actas realizadas por este grupo de trabajo, qu
 En el menu de la derecha se encuentran las distintas conclusiones que hemos ido sacando una vez completabamos una iteración,
 con la opinión de cada recurso según la fase que se le haya asignado.
 
-También existiran otros recursos como por ejemplo la planificación que realizamos para el desarrollo del proyecto y los diferentes
+También existirán otros recursos como por ejemplo la planificación que realizamos para el desarrollo del proyecto y los diferentes
 manifiestos que se podrán crear si surgiera alguna discrepancia entre fases.
 
 Por último, tenemos también los documentos de Gestión de Calidad y Gestión de Configuración.
