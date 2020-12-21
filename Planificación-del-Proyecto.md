@@ -1,0 +1,1 @@
+[Planificación del Proyecto](https://github.com/JASantacruz/ISOFT2-2021-C03/blob/main/Documentacion/PLANIFICACION%20DEL%20PROYECTO.pdf)
