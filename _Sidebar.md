@@ -5,3 +5,4 @@
 * [Conclusiones Iteración 2](https://docs.google.com/document/d/1dUnwGDxTGPo3G_3jnA7H59dhvBAI4JMrO-8FCLeVW4E/edit?usp=sharing)
 * [Conclusiones Iteración 3](https://docs.google.com/document/d/1dD3kvJUSQXZNC6UxYDkxzF3P8pYd0fLpSVp7FuTDFRU/edit?usp=sharing)
 * [Conclusiones Iteración 4](https://docs.google.com/document/d/1AsHLPVr0YDI9MJV9oPwGOIBG1WNuk3ypFf5leQ2b8WY/edit?usp=sharing)
+* [Conclusiones Iteración 5](https://docs.google.com/document/d/1WaaUJwQ12BvPUjM1asnM9kjS8dzPkbd63ZoVkjTqiho/edit)
