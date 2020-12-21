@@ -8,7 +8,7 @@ con la opinión de cada recurso según la fase que se le haya asignado.
 También existirán otros recursos como por ejemplo la planificación que realizamos para el desarrollo del proyecto y los diferentes
 manifiestos que se podrán crear si surgiera alguna discrepancia entre fases.
 
-Por último, tenemos también los documentos de Gestión de Calidad y Gestión de Configuración.
+Por último, tenemos también los documentos de Gestión de Calidad y Gestión de Configuración y Mantenimiento.
 ***
 1. [Acta 1 - 27/10/2020](https://github.com/JASantacruz/ISOFT2-2021-C03/wiki/Acta-1.-27-10-2020)
 2. [Acta 2 - 09/11/2020](https://github.com/JASantacruz/ISOFT2-2021-C03/wiki/Acta-2.-09-11-2020)
