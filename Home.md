@@ -1,6 +1,14 @@
 ### ¡Bienvenidos a la Wiki del grupo de trabajo C03 de Ingeniería del Software II!
+## Contenido de la Wiki
 Aquí tendrás acceso a todas las actas realizadas por este grupo de trabajo, que quedan representadas en cada página. 
 
+En el menu de la derecha se encuentran las distintas conclusiones que hemos ido sacando una vez completabamos una iteración,
+con la opinión de cada recurso según la fase que se le haya asignado.
+
+También existiran otros recursos como por ejemplo la planificación que realizamos para el desarrollo del proyecto y los diferentes
+manifiestos que se podrán crear si surgiera alguna discrepancia entre fases.
+
+Por último, tenemos también los documentos de Gestión de Calidad y Gestión de Configuración.
 ***
 1. [Acta 1 - 27/10/2020](https://github.com/JASantacruz/ISOFT2-2021-C03/wiki/Acta-1.-27-10-2020)
 2. [Acta 2 - 09/11/2020](https://github.com/JASantacruz/ISOFT2-2021-C03/wiki/Acta-2.-09-11-2020)
@@ -13,3 +21,12 @@ Aquí tendrás acceso a todas las actas realizadas por este grupo de trabajo, qu
 9. [Acta 9 - 16/12/2020](https://github.com/JASantacruz/ISOFT2-2021-C03/wiki/Acta-9.-16-12-2020)
 10. [Acta 10 - 18/12/2020](https://github.com/JASantacruz/ISOFT2-2021-C03/wiki/Acta-10.-18-12-2020)
 11. [Acta 11 - 20/12/2020](https://github.com/JASantacruz/ISOFT2-2021-C03/wiki/Acta-11.-20-12-2020)
+***
+### ¿Cuál ha sido nuestra motivación?
+Esta pregunta puede ser un poco "trampa", ya que todo estudiante se centra en aprender todo lo que pueda para que luego se refleje
+en las distintas notas su aprobado, en nuestro caso, lo que más nos fomentó a comenzar con un impulso más notorio fue nuestro profesor
+(ya sabemos todos que esto se podría considerar "peloteo" pero las cosas hay que decirlas como son), además del tiempo que siempre esta
+en contra sumado a los distintos trabajos de otras asignaturas, nos hizo que no dejaramos este trabajo en limbo. Además otra motivación
+importante fue que al tener amigos estudiando en 4º, nos comentaron que las nuevas herramientas para nosotros que son GitHub y Maven se usaban
+bastante y nos serían de gran utilidad en un futuro. Por último y no menos importante nuestra propia motivación que llevamos arrastrando desde 
+el primer año que entramos en la universidad con la ilusión de terminar la carrera y trabajar de aquello que nos llama la atención y nos gusta.
