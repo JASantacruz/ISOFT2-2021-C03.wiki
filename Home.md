@@ -12,3 +12,4 @@ Aquí tendrás acceso a todas las actas realizadas por este grupo de trabajo, qu
 8. [Acta 8 - 14/12/2020](https://github.com/JASantacruz/ISOFT2-2021-C03/wiki/Acta-8.-14-12-2020)
 9. [Acta 9 - 16/12/2020](https://github.com/JASantacruz/ISOFT2-2021-C03/wiki/Acta-9.-16-12-2020)
 10. [Acta 10 - 18/12/2020](https://github.com/JASantacruz/ISOFT2-2021-C03/wiki/Acta-10.-18-12-2020)
+11. [Acta 11 - 20/12/2020](https://github.com/JASantacruz/ISOFT2-2021-C03/wiki/Acta-11.-20-12-2020)
