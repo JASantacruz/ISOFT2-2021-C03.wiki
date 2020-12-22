@@ -1,4 +1,5 @@
 ### ¡Bienvenidos a la Wiki del grupo de trabajo C03 de Ingeniería del Software II!
+![](https://cdn.discordapp.com/attachments/761856855995449364/791055769474695228/logoFritura128.jpg)
 ## Contenido de la Wiki
 En el apartado "pages" tendrás acceso a todas las actas realizadas por este grupo de trabajo, que quedan representadas en cada página. 
 
