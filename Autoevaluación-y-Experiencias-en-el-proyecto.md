@@ -1,3 +1,4 @@
+<div class=text-justify>
 # Contenido
 En esta página se mostrará las opiniones inviduales de todos los miembros del equipo referente al proyecto realizado.
 ## Javier Santana Delgado
