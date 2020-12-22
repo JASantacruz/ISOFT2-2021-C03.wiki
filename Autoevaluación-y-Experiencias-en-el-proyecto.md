@@ -1,4 +1,3 @@
-<div class=text-justify>
 # Contenido
 En esta página se mostrará las opiniones inviduales de todos los miembros del equipo referente al proyecto realizado.
 ## Javier Santana Delgado
@@ -43,4 +42,3 @@ Por otra parte, he visto la importancia en cuanto al uso de herramientas como gi
 En cuanto a mi compañero de recurso Julio creo que hemos sabido llevar las cosas de la mejor forma posible puesto que los dos nos conocemos ya demasiado y nos gusta hacer las cosas bien. Lo que también me gusta es que los dos somos muy cabezotas y tenemos casi siempre opiniones distintas y eso no es nada malo, sino todo lo contrario, porque te ayuda a debatir y ver que no siempre las soluciones se encuentran rápido y mucho menos que siempre uno debe llevar la razón. En mi opinión, tuvimos que implementar la iteración mas larga y compleja y el primer obstáculo que nos encontramos fue Maven. Pasamos varios días buscando como locos como hacer dependencias entre módulos pero es que aún así, una vez sabíamos, seguíamos con problemas porque había iteraciones que tenían dependencias entre ellas por lo que preguntamos a Ismael y finalmente supimos solucionarlo. Esta fue una de las cosas que mas tiempo nos llevo pero a pesar de todo, fue una de las cosas que más me hizo aprender de Maven. 
 
 Finalmente, en cuanto al grupo en general también estoy conforme y creo que mas o menos todos hemos trabajado bastante bien por lo que espero que finalmente consigamos superar estas practicas y comprobar que hemos aprendido mucho. 
-
