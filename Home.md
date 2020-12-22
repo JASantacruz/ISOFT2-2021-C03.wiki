@@ -10,7 +10,8 @@ manifiestos que se podrán crear si surgiera alguna discrepancia entre fases.
 
 Por último, tenemos también los documentos de Gestión de Calidad y Gestión de Configuración y Mantenimiento.
 ***
-
+[Actas] (https://github.com/JASantacruz/ISOFT2-2021-C03/wiki/Actas)
+***
 En este enlace se muestran las opiniones del equipo.
 
 [Autoevaluación y Experiencias en el proyecto](https://github.com/JASantacruz/ISOFT2-2021-C03/wiki/Autoevaluaci%C3%B3n-y-Experiencias-en-el-proyecto)
