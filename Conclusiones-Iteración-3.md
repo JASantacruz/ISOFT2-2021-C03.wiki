@@ -1,0 +1,1 @@
+* [Conclusiones Iteración 3](https://docs.google.com/document/d/1dD3kvJUSQXZNC6UxYDkxzF3P8pYd0fLpSVp7FuTDFRU/edit?usp=sharing)
