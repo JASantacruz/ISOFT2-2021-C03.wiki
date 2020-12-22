@@ -2,10 +2,14 @@
 ![](https://cdn.discordapp.com/attachments/761856855995449364/791055769474695228/logoFritura128.jpg)
 ## Contenido de la Wiki
 En el apartado "pages" tendrás acceso a todas las actas realizadas por este grupo de trabajo, que quedan representadas en cada página. 
+
 En el apartado de conclusiones se encuentran todas las conclusiones que hemos ido sacando una vez completábamos cada iteración, con la opinión de cada recurso según la fase que se le haya asignado.
+
 También existen otros apartados como por ejemplo la planificación que realizamos para el desarrollo del proyecto y los diferentes
 manifiestos que se podrán crear si surgiera alguna discrepancia entre fases, que estarían en "Información adicional (Importante)".
+
 Tenemos también los documentos de Gestión de Calidad, Gestión de Configuración, Pruebas y Mantenimiento, en el apartado "Planes de Gestión".
+
 Por último, situaremos la autoevaluación de cada persona del equipo en el apartado en el apartado "Autoevaluación y Experiencias en el proyecto".
 
 ***
