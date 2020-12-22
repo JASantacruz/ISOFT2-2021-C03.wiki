@@ -1,0 +1,1 @@
+* [Revisión Iteración 1](https://docs.google.com/document/d/1q4_7PmdJ1vFUhbBl1571G5BnSNlNxlnckVes0Z9hnsI/edit?usp=sharing)
