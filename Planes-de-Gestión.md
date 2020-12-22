@@ -1,4 +1,4 @@
 * [Plan de gestión de calidad](https://github.com/JASantacruz/ISOFT2-2021-C03/blob/main/Documentacion/PLAN%20DE%20GESTI%C3%93N%20DE%20CALIDAD.pdf)
 * [Plan de gestión de configuración](https://github.com/JASantacruz/ISOFT2-2021-C03/blob/main/Documentacion/PLAN%20DE%20GESTI%C3%93N%20DE%20CONFIGURACI%C3%93N.pdf)
 * [Plan de gestión de gestión de mantenimiento](https://github.com/JASantacruz/ISOFT2-2021-C03/blob/main/Documentacion/PLAN%20DE%20GESTI%C3%93N%20DE%20MANTENIMIENTO.pdf)
-*[Plan de gestión de pruebas](https://github.com/JASantacruz/ISOFT2-2021-C03/blob/main/Documentacion/PLAN%20DE%20GESTI%C3%93N%20DE%20PRUEBAS.pdf)
+* [Plan de gestión de pruebas](https://github.com/JASantacruz/ISOFT2-2021-C03/blob/main/Documentacion/PLAN%20DE%20GESTI%C3%93N%20DE%20PRUEBAS.pdf)
