@@ -1,0 +1,1 @@
+* [Manifiesto de cambios Iteración 1](https://docs.google.com/document/d/1d9E0Zp1Ohbqda7A6FSPHkgEFAPGqUisihI4NFb0sZq8/edit)
