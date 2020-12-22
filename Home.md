@@ -10,7 +10,7 @@ manifiestos que se podrán crear si surgiera alguna discrepancia entre fases, qu
 
 Tenemos también los documentos de Gestión de Calidad, Gestión de Configuración, Pruebas y Mantenimiento, en el apartado "Planes de Gestión".
 
-Si desea acceder a nuestra página web oficial disponemos del apartado "Página Web oficial de Fritura"
+Si desea acceder a nuestra página web oficial disponemos del apartado "Página Web oficial de Fritura".
 
 Por último, situaremos la autoevaluación de cada persona del equipo en el apartado en el apartado "Autoevaluación y Experiencias en el proyecto".
 
