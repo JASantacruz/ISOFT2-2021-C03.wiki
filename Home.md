@@ -8,11 +8,10 @@ con la opinión de cada recurso según la fase que se le haya asignado.
 También existirán otros recursos como por ejemplo la planificación que realizamos para el desarrollo del proyecto y los diferentes
 manifiestos que se podrán crear si surgiera alguna discrepancia entre fases.
 
-Por último, tenemos también los documentos de Gestión de Calidad y Gestión de Configuración y Mantenimiento.
+Tenemos también los documentos de Gestión de Calidad y Gestión de Configuración y Mantenimiento.
 
-En este enlace se muestran las opiniones del equipo.
+Por último encontramos la autoevaluación de cada persona del equipo en la parte de la derecha.
 
-[Autoevaluación y Experiencias en el proyecto](https://github.com/JASantacruz/ISOFT2-2021-C03/wiki/Autoevaluaci%C3%B3n-y-Experiencias-en-el-proyecto)
 ***
 ## ¿Cuál ha sido nuestra motivación?
 Esta pregunta puede ser un poco "trampa", ya que todo estudiante se centra en aprender todo lo que pueda para que luego se refleje
