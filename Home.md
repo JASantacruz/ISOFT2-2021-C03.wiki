@@ -28,11 +28,3 @@ A petición de una organización se creo nuestro proyecto "Fritura", hubo varios
 con este nombre. Lo que contiene este software desarrollado son las funcionalidades necesarias para llevar un negocio de la manera más automática
 posible enfocado a la hostelería. Estas funcionalidades serán recogidas de los requisitos que nos especificó la organización, como por ejemplo
 realizar una comanda, reservar una mesa...
-
-* [Planificación](https://docs.google.com/spreadsheets/d/1DyHf1Om3OfjjcWit0Ftyx2GN6O56btiHXcXvnrn2tJs/edit?usp=sharing)
-* [Revisión Iteración 1](https://docs.google.com/document/d/1q4_7PmdJ1vFUhbBl1571G5BnSNlNxlnckVes0Z9hnsI/edit?usp=sharing)
-* [Manifiesto de cambios Iteración 1](https://docs.google.com/document/d/1d9E0Zp1Ohbqda7A6FSPHkgEFAPGqUisihI4NFb0sZq8/edit)
-* [Conclusiones Iteración 1](https://docs.google.com/document/d/1D_yYaT01oYadF-NMc_zmxYarNfNEI0F6y7rd8nZ4zN8/edit?usp=sharing)
-* [Conclusiones Iteración 2](https://docs.google.com/document/d/1dUnwGDxTGPo3G_3jnA7H59dhvBAI4JMrO-8FCLeVW4E/edit?usp=sharing)
-* [Conclusiones Iteración 3](https://docs.google.com/document/d/1dD3kvJUSQXZNC6UxYDkxzF3P8pYd0fLpSVp7FuTDFRU/edit?usp=sharing)
-* [Conclusiones Iteración 4](https://docs.google.com/document/d/1AsHLPVr0YDI9MJV9oPwGOIBG1WNuk3ypFf5leQ2b8WY/edit?usp=sharing)
