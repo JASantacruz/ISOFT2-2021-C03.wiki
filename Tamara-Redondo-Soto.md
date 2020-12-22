@@ -1,0 +1,12 @@
+Hola, quién esté leyendo esto. 
+No soy muy buena escribiendo conclusiones, pero allá voy.
+Ha llegado el tan esperado día!, ya podemos decir que damos por finalizado el proyecto que tantas horas nos ha llevado, que nos ha acompañado todo este cuatri y no sabíamos por donde cogerlo en un principio, la verdad, me daba mucho miedo este proyecto, y me siento orgullosa de los conocimientos que hemos ido adquiriendo poco a poco, 
+pasando por todas las iteraciones y desenvolviéndonos tan bien en las distintas tareas. 
+Siendo totalmente sincera, mi experiencia personal ha sido bastante dura, inicialmente estaba muy perdida con Github y Maven y me ha llevado tiempo poder comprender como funcionan, pero al 100% ni mucho menos, aún me queda mucho por aprender. Luego a medida que iba avanzando el proyecto el susto se me iba quitando porque me veía capaz de hacer cada vez más cosas, me sentía realizada y bastante bien.
+
+Cuando Ismael nos introdujo el laboratorio, nos planteaba un nuevo reto, ser capaces de llevar a cabo un proyecto con tanto peso, que nos llevaría muchísimo tiempo y requeriría de muchísimos conocimientos.
+Este reto ha sido llevadero en parte por mi compañero de recurso y de vida, José Antonio Santacruz Gallego, con el que comparto gran parte de mi tiempo desde el primer curso. Y de verdad, que le agradezco mucho todas las horas que hemos invertido en este proyecto porque ha sido una gran ayuda para mi, he trabajo súper agusto con él y hemos cumplido finalmente con el objetivo.
+En cuanto al resto de compañeros, considero que hemos trabajado bastante bien juntos, ya que nos conocemos de antes y tenemos confianza, todos hemos estado disponibles para las actas, también si teníamos algún problema y, sobretodo, aportamos nuestro granito de arena que ha hecho posible finalizar este proyecto. 
+
+En general creo que el proyecto nos ha salido bastante bien, eso no quiere decir que tengamos un 10 ni mucho menos, pero me siento bastante satisfecha por lo realizado y aprendido y eso es lo más importante al fin y al cabo, obtener conocimientos y experiencia para que en un futuro próximo cuando salgamos a buscar trabajo tengamos la seguridad de tener un título universitario ganado con esfuerzo y sobretodo, con muchisimos conceptos aprendidos.
+Este laboratorio cumple con ese objetivo, ya que este reto nos ha permitido aprender y ponernos en un contexto más realista de proyecto de empresa, que considero que es una de las cosas más importantes en esta carrera.
